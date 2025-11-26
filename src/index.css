@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.field{
+    @apply block w-full mb-2 text-end pr-2 rounded border border-white focus:outline-0
+
+}
